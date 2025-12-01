@@ -97,9 +97,6 @@ export default function Home() {
               <p className="text-brown-700 leading-relaxed">
                 Flaky, buttery layers wrapped around rich dark chocolate. The best you'll ever have.
               </p>
-              <div className="mt-4 inline-block bg-brown-600 text-warm-cream px-4 py-1 rounded-full text-sm font-heading font-semibold">
-                Special
-              </div>
             </div>
 
             <div className="bg-coral-50 rounded-3xl p-8 shadow-lg transform hover:rotate-1 transition-transform">
@@ -107,9 +104,6 @@ export default function Home() {
               <p className="text-brown-700 leading-relaxed">
                 Crunchy with sugar, sticky and tart with apple cider. Pure weekend magic.
               </p>
-              <div className="mt-4 inline-block bg-brown-600 text-warm-cream px-4 py-1 rounded-full text-sm font-heading font-semibold">
-                Special
-              </div>
             </div>
 
             <div className="bg-coral-50 rounded-3xl p-8 shadow-lg transform hover:rotate-1 transition-transform">
