@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, ScrollRestoration } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Home from './pages/Home';
@@ -10,6 +10,7 @@ import Visit from './pages/Visit';
 function App() {
   return (
     <Router>
+      <ScrollRestoration />
       <div className="min-h-screen flex flex-col">
         <Header />
         <main className="flex-grow">
