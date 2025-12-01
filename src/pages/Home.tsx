@@ -53,7 +53,7 @@ export default function Home() {
         <div className="container mx-auto px-6 text-center relative z-10">
           <WavyLine color="#FFE24D" className="max-w-md mx-auto mb-8" />
           <h1 className="mb-6 text-warm-cream text-shadow">
-            SMALL BATCH, HUGE TASTE
+            CRUST NEVER SLEEPS
           </h1>
           <p className="text-xl md:text-2xl mb-12 text-warm-cream font-heading max-w-2xl mx-auto">
             Artisan croissants, breads & treats in West Asheville. Open Saturday 8–2, Sunday 9–2.
@@ -78,7 +78,7 @@ export default function Home() {
           <div className="flex flex-wrap justify-center items-center gap-12 md:gap-16">
             <CircleBadge text="Small Batch" icon={Coffee} size="md" color="brown" />
             <CircleBadge text="Hidden Gem" icon={Award} size="md" color="cream" />
-            <CircleBadge text="Weekend Only" icon={Clock} size="md" color="brown" />
+            <CircleBadge text="Always Delicious" icon={Clock} size="md" color="brown" />
           </div>
         </div>
       </section>
@@ -98,7 +98,7 @@ export default function Home() {
                 Flaky, buttery layers wrapped around rich dark chocolate. The best you'll ever have.
               </p>
               <div className="mt-4 inline-block bg-brown-600 text-warm-cream px-4 py-1 rounded-full text-sm font-heading font-semibold">
-                Weekend Special
+                Special
               </div>
             </div>
 
@@ -108,7 +108,7 @@ export default function Home() {
                 Crunchy with sugar, sticky and tart with apple cider. Pure weekend magic.
               </p>
               <div className="mt-4 inline-block bg-brown-600 text-warm-cream px-4 py-1 rounded-full text-sm font-heading font-semibold">
-                Weekend Special
+                Special
               </div>
             </div>
 
