@@ -142,7 +142,7 @@ export default function Home() {
                 <Star key={i} size={32} className="fill-golden-300 text-golden-300" />
               ))}
             </div>
-            <h2 className="font-heading text-2xl mb-2">What Our Neighbors Say</h2>
+            <h2 className="font-heading text-2xl mb-2">What Our Customers Say</h2>
           </div>
 
           <div className="relative">
