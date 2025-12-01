@@ -1,0 +1,11 @@
+# Crust Never Sleeps Bakery - Robots.txt
+# Allow all search engines to crawl and index the site
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://crustneversleepsbakery.com/sitemap.xml
+
+# Crawl delay (optional, helps prevent server overload)
+Crawl-delay: 1
