@@ -62,7 +62,7 @@ export default function Reviews() {
           <h1 className="mb-4 text-shadow">Rave Reviews</h1>
           <WavyLine color="#FFE24D" className="max-w-md mx-auto mb-6" />
           <p className="text-xl text-warm-cream font-heading max-w-2xl mx-auto">
-            Don't just take our word for it. Here's what our neighbors have to say.
+            Don't just take our word for it. Here's what our customers have to say.
           </p>
         </div>
       </div>
