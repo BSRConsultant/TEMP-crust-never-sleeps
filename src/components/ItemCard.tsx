@@ -78,7 +78,7 @@ export default function ItemCard({ name, description, category, isSpecial, image
           <h3 className="text-xl font-heading font-bold text-brown-800">{name}</h3>
           {isSpecial && (
             <span className={`${colors.special} text-xs px-3 py-1 rounded-full font-heading font-bold whitespace-nowrap`}>
-              Weekend Special
+              Special
             </span>
           )}
         </div>
