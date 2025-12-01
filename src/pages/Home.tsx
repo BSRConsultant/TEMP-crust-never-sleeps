@@ -1,6 +1,7 @@
 import CircleBadge from '../components/CircleBadge';
 import WavyLine from '../components/WavyLine';
 import BlobShape from '../components/BlobShape';
+import ReviewCarousel from '../components/ReviewCarousel';
 import { Coffee, Award, Clock, Instagram, Star, Heart, ChevronDown, ChevronUp } from 'lucide-react';
 import { useState } from 'react';
 import { businessData } from '../data/businessData';
@@ -145,31 +146,7 @@ export default function Home() {
             <h2 className="font-heading text-2xl mb-2">What Our Customers Say</h2>
           </div>
 
-          <div className="relative">
-            <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-brown-700 to-transparent z-10" />
-            <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-brown-700 to-transparent z-10" />
-
-            <div className="overflow-hidden">
-              <div className="flex gap-6 animate-scroll hover:pause-animation">
-                {[...businessData.reviews, ...businessData.reviews].map((review, index) => (
-                  <div
-                    key={index}
-                    className="flex-none w-[500px] bg-brown-600/50 backdrop-blur-sm rounded-2xl p-6 border border-golden-300/20"
-                  >
-                    <div className="flex gap-1 mb-3">
-                      {[...Array(5)].map((_, i) => (
-                        <Star key={i} size={16} className="fill-golden-300 text-golden-300" />
-                      ))}
-                    </div>
-                    <p className="text-warm-cream/90 mb-4 leading-relaxed line-clamp-4">
-                      "{review.text}"
-                    </p>
-                    <p className="text-golden-200 font-heading">— {review.author}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
+          <ReviewCarousel reviews={businessData.reviews} />
 
           <div className="flex justify-center mt-12">
             <CircleBadge text="Read Reviews" size="md" color="golden" to="/reviews" />
