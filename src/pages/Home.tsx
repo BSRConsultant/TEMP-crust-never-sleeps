@@ -98,7 +98,7 @@ export default function Home() {
                 Flaky, buttery layers wrapped around rich dark chocolate. The best you'll ever have.
               </p>
               <div className="mt-4 inline-block bg-brown-600 text-warm-cream px-4 py-1 rounded-full text-sm font-heading font-semibold">
-                Weekend Special
+                Special
               </div>
             </div>
 
@@ -108,7 +108,7 @@ export default function Home() {
                 Crunchy with sugar, sticky and tart with apple cider. Pure weekend magic.
               </p>
               <div className="mt-4 inline-block bg-brown-600 text-warm-cream px-4 py-1 rounded-full text-sm font-heading font-semibold">
-                Weekend Special
+                Special
               </div>
             </div>
 
