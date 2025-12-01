@@ -53,7 +53,7 @@ export default function Home() {
         <div className="container mx-auto px-6 text-center relative z-10">
           <WavyLine color="#FFE24D" className="max-w-md mx-auto mb-8" />
           <h1 className="mb-6 text-warm-cream text-shadow">
-            SMALL BATCH, BIG FLAVOR
+            FRESH, HANDMADE, DELICIOUS
           </h1>
           <p className="text-xl md:text-2xl mb-12 text-warm-cream font-heading max-w-2xl mx-auto">
             Artisan croissants, breads & treats in West Asheville. Open Saturday 8–2, Sunday 9–2.
