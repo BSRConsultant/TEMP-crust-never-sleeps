@@ -78,7 +78,7 @@ export default function Home() {
           <div className="flex flex-wrap justify-center items-center gap-12 md:gap-16">
             <CircleBadge text="Small Batch" icon={Coffee} size="md" color="brown" />
             <CircleBadge text="Hidden Gem" icon={Award} size="md" color="cream" />
-            <CircleBadge text="Weekend Only" icon={Clock} size="md" color="brown" />
+            <CircleBadge text="Always Delicious" icon={Clock} size="md" color="brown" />
           </div>
         </div>
       </section>
