@@ -40,8 +40,8 @@ export default function About() {
               </p>
               <p>
                 Being weekend-only isn't just about our sanity (though it helps). It means every item is special. Every
-                batch is limited. Every visit is an occasion. We're not trying to feed the masses—we're trying to make
-                your Saturday morning a little more magical.
+                batch is limited. Every visit is an occasion, and we're just trying to make
+                your weekend mornings a little more magical.
               </p>
             </div>
           </div>
